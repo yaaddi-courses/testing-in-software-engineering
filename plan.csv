@@ -1,0 +1,35 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Why Test at All,What Testing Actually Buys You,What do tests catch early?,1,What do tests catch early?,,teach,2
+Why Test at All,The Real Cost of Not Testing,Where is a bug cheapest to fix?,1,Where is a bug cheapest to fix?,,teach,7
+The Testing Pyramid,Unit Tests,What does a unit test check?,1,unit test,unit test,teach,12
+The Testing Pyramid,Integration Tests,What does an integration test check?,1,integration test,integration test,teach,17
+The Testing Pyramid,End-to-End Tests,What does an end-to-end test simulate?,1,end-to-end test,end-to-end test,teach,22
+The Testing Pyramid,Balancing the Pyramid,Which test type should you have the most of?,1,test pyramid,test pyramid,teach,27
+Writing Good Unit Tests,"Arrange, Act, Assert",What does the Act step do?,1,Arrange|Act|Assert|AAA,Arrange|Act|Assert|AAA,teach,32
+Writing Good Unit Tests,"What Makes a Test ""Good""",What should a good test check?,1,What should a good test check?,,teach,37
+Writing Good Unit Tests,Naming Tests So They Explain Themselves,What should a test name describe?,1,What should a test name describe?,,teach,42
+Writing Good Unit Tests,Choosing the Right Assertion,Why prefer a specific assertion?,2,Why prefer a specific assertion?,,teach,47
+Test Doubles,"Mocks, Stubs, Fakes, and Spies",What does a mock check beyond a stub?,2,stub|mock|fake|spy,stub|mock|fake|spy,teach,52
+Test Doubles,"Mocks, Stubs, Fakes, and Spies",Which is a kind of test double?,2,test double,test double,teach,228
+Test Doubles,"When Mocking Helps, and When It Hurts",What can over-mocking hide?,2,mocking,mocking,teach,57
+Coverage and Quality,What Code Coverage Really Measures,100% coverage only shows which lines ___.,2,code coverage,code coverage,teach,62
+Coverage and Quality,Testing Edge Cases and Boundaries,Where do bugs love to hide?,2,boundary case|happy path,boundary case|happy path,teach,67
+Coverage and Quality,"Testing Failure Paths, Not Just Success",What should you also test besides success?,2,What should you also test besides success?,,teach,72
+Test-Driven Development,"Red, Green, Refactor",What comes first in the TDD cycle?,2,TDD,TDD,teach,77
+Test-Driven Development,What TDD Is Actually Good and Bad At,When does TDD tend to slow you down?,3,When does TDD tend to slow you down?,,teach,82
+Integration and System Testing,Testing Against a Real Database,What does a real database catch?,3,What does a real database catch?,,teach,87
+Integration and System Testing,Testing HTTP APIs,What does an API test check?,3,API test,API test,teach,92
+Integration and System Testing,Contract Testing Between Services,What does a contract test catch?,3,contract test,contract test,teach,97
+End-to-End and UI Testing,Browser-Driven End-to-End Tests,What does a browser-driven test control?,3,browser-driven test,browser-driven test,teach,102
+End-to-End and UI Testing,Flaky Tests: Causes and Fixes,What makes a test flaky?,3,flaky test|race condition,flaky test|race condition,teach,107
+Beyond Functional Correctness,Performance and Load Testing,What does a load test simulate?,3,load test,load test,teach,112
+Beyond Functional Correctness,Basic Security Testing,Give an example security issue to test for.,3,security testing|SQL injection,security testing|SQL injection,teach,117
+Beyond Functional Correctness,Basic Accessibility Testing,What can accessibility testing check?,3,accessibility testing,accessibility testing,teach,122
+Process and Practice,Regression Testing,What does regression testing catch?,4,regression test,regression test,teach,127
+Process and Practice,Running Tests in CI/CD,When does a CI pipeline run tests?,4,CI pipeline,CI pipeline,teach,132
+Process and Practice,Managing Test Data,What should each test manage itself?,4,What should each test manage itself?,,teach,137
+Process and Practice,Writing a Test With Every Bug Fix,What should a bug-fix test do on old code?,4,What should a bug-fix test do on old code?,,teach,142
+Leveling Up,Property-Based Testing,What does property-based testing generate?,4,property-based testing,property-based testing,teach,147
+Leveling Up,Mutation Testing,What does mutation testing intentionally do?,4,mutation testing|mutant,mutation testing|mutant,teach,152
+Leveling Up,When Not to Write a Test,Give an example that rarely needs a test.,4,Give an example that rarely needs a test.,,teach,157
+Review,Recap: Key Terms,Recap pack 34,4,end-to-end test|test pyramid|Arrange|Act|Assert|AAA|mocking|code coverage|boundary case|API test|contract test|browser-driven test|flaky test|race condition|load test|SQL injection|security testing|accessibility testing|CI pipeline|property-based testing|mutation testing|mutant|test double,,review,232

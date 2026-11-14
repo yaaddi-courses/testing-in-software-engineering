@@ -21,7 +21,7 @@ The fix is well known: never build queries by joining strings. Use parameters, a
 ## accessibility testing {#accessibility-testing}
 Accessibility testing checks that the software can be used by everyone, including people who are blind, deaf, color-blind, who cannot use a mouse or who have motor or cognitive differences. Typical checks: can a screen reader announce every control, can the whole app be used from the keyboard, do images have text descriptions, and is there enough contrast between text and background?
 
-The Web Content Accessibility Guidelines set measurable targets. For normal-sized text, the contrast ratio should be at least 4.5 to 1. Automated tools catch about a third of the issues, and a person testing with a keyboard and a screen reader finds the rest.
+The Web Content Accessibility Guidelines set measurable targets. For normal-sized text, the contrast ratio should be at least 4.5 to 1. Automated tools catch only some of the issues, and a person testing with a keyboard and a screen reader finds the rest.
 
 ## A worked example {#example}
 First, SQL injection against a small in-memory database.

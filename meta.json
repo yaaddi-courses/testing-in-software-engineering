@@ -4,7 +4,7 @@
   "description": "Why tests actually pay off, the different kinds worth writing, and the habits â€” TDD, coverage, flaky-test fixes, CI â€” that keep a suite trustworthy.",
   "image": "cover.png",
   "file": "testing-in-software-engineering.zip",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "tags": [
     "testing",
     "software-engineering",
@@ -46,6 +46,11 @@
       "version": "1.1.4",
       "date": "2026-10-29",
       "notes": "Wording fixes so cards do not use terms before they are taught and practice cards mention their topic."
+    },
+    {
+      "version": "1.1.5",
+      "date": "2026-11-14",
+      "notes": "Haiku review fixes: corrected factual errors and cards that did not match what their lesson teaches."
     }
   ],
   "toc": [

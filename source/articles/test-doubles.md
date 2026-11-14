@@ -43,7 +43,7 @@ stub.quote.return_value = 5
 print(total_with_shipping([10, 20], stub))
 # 35
 
-# Mock or spy behavior: check how it was called
+# Spy-style check: inspect how it was called
 stub.quote.assert_called_once_with(2)
 print(stub.quote.call_args)
 # call(2)
@@ -63,7 +63,7 @@ print(total_with_shipping([10, 20], FakeShipping()))
 Let's read it:
 
 1. As a stub, the shipping service always answers 5, so the total is 10 + 20 + 5 = 35.
-2. The same object then acts as a mock: `assert_called_once_with(2)` fails the test if the function did not ask for a quote for exactly two items. The recorded call is also a spy's output, which you can print or examine.
+2. The same object then acts as a spy: `assert_called_once_with(2)` inspects the recorded call afterward and fails the test if the function did not ask for a quote for exactly two items. A mock would state that expectation up front instead.
 3. The fake has real logic: 2 items at 2 each is 4, so the total is 10 + 20 + 4 = 34.
 
 The stub tests the arithmetic, the mock tests the conversation with the service and the fake lets you test many carts without an external service.

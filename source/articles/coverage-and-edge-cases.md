@@ -46,7 +46,7 @@ print(len(cases), "cases passed")
 
 Let's read it:
 
-1. The first case is the happy path, and it alone would give 100 percent line coverage if the code had no `if`.
+1. The first case is the happy path: normal text with words in it, which the function handles without trouble.
 2. The empty text and the spaces-only text are boundary cases. A version of the function that used `text.split()[0]` directly would crash with an index error on both.
 3. The single word checks the other end: a list with exactly one item.
 

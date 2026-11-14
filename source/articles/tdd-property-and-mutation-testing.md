@@ -71,7 +71,7 @@ Let's read it:
 3. The strong test adds a boundary check at 18. It passes for the real code and fails for the mutant, so the mutant is killed.
 4. The last part states two properties of sorting and checks them on 200 random lists. No hand-written example was needed.
 
-Mutation testing found the missing boundary test automatically. TDD would have encouraged writing that test first.
+The surviving mutant showed the missing boundary test, and the author then wrote it. TDD would have encouraged writing that test first.
 
 ## A common mistake {#mistake}
 A common slip is treating a high mutation score or a perfect TDD record as proof of correctness. They improve the tests, but they cannot check a requirement that was misunderstood.
